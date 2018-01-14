@@ -9,7 +9,7 @@
 下载 [shadowsocks](https://github.com/shadowsocks/shadowsocks-windows/releases/download/4.0.7/Shadowsocks-4.0.6.zip)
 
 
-如果你的 windows 系统版本在 windows 10 以下，需要安装
+如果你的 windows 系统版本在 windows 10 以下，需要先安装
 [.NET Framework 4.6.2](https://www.microsoft.com/zh-CN/download/details.aspx?id=53344)
 
 在桌面（或者其他位置也可以）创建一个名为 “shadowsocks” 目录，
