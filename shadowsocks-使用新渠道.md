@@ -23,5 +23,5 @@
 
 - Windows 下使用 参考：[Windows 下使用](https://github.com/chengxin123123/chengxin/wiki/windows-%E4%B8%8B%E4%BD%BF%E7%94%A8)
 - Mac os 下使用 参考： [Mac os 下使用](https://github.com/chengxin123123/chengxin/wiki/Mac-os-%E4%B8%8B%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8)
-
+- 安卓和iPhone 下使用： 只要安装了安装了 shadowsocks 客户端的手机都可以使用橙心提供的 ss 服务器帐号。
 
