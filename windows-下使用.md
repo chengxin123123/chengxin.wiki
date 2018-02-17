@@ -1,6 +1,6 @@
 
 
-## 1. shadowsock 安装教程
+## 1. 下载安装
 
 下载 [shadowsocks](https://github.com/shadowsocks/shadowsocks-windows/releases/download/4.0.7/Shadowsocks-4.0.6.zip)
 
