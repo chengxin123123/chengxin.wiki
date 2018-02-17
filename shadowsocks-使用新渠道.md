@@ -1,7 +1,7 @@
 # 使用引导
 
 ## 1. 注册帐号
- 首先在  [https://sddy8.com/home/login](https://sddy8.com/home/login) 注册帐号。
+ 首先在  [https://sddy8.com/home/login](https://sddy8.com/home/signup) 注册帐号。
  
  > 验证码发送有时稍微有延迟， 如果没有即时收到，请稍后 1-2 分钟重新接收。
  
