@@ -20,7 +20,8 @@
 
 ![](https://sfault-image.b0.upaiyun.com/511/701/511701014-5a87ef91198ba_articlex)
 
-如果你还没有 ss 帐号请先参考 [shadowsocks使用渠道](https://github.com/chengxin123123/chengxin/wiki/shadowsocks-%E4%BD%BF%E7%94%A8%E6%96%B0%E6%B8%A0%E9%81%93) 获取帐号
+如果你还没有 ss 帐号请先参考 [shadowsocks使用渠道](https://github.com/chengxin123123/chengxin/wiki/shadowsocks-%E4%BD%BF%E7%94%A8%E6%96%B0%E6%B8%A0%E9%81%93) 获取帐号。
+
  点击 “ok” 保存。
 
 再次点击 shadowsocks 图标，选择“Auto proxy mode”，然后在 “Server” 中勾选刚刚添加的服务器。
